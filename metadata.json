@@ -1,0 +1,5 @@
+{
+  "name": "Dactylos - Fingerprint Analysis",
+  "description": "An AI-powered fingerprint comparison and analysis tool for identifying matching patterns and minutiae.",
+  "requestFramePermissions": ["camera"]
+}

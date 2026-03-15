@@ -1,0 +1,23 @@
+{
+  "entities": {
+    "FingerprintRecord": {
+      "title": "Fingerprint Record",
+      "description": "A stored fingerprint sample with metadata and image data.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "Unique identifier for the record" },
+        "label": { "type": "string", "description": "User-provided label for the fingerprint" },
+        "imageData": { "type": "string", "description": "Base64 encoded image data" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Timestamp of creation" },
+        "ownerId": { "type": "string", "description": "UID of the user who owns this record" }
+      },
+      "required": ["id", "label", "imageData", "createdAt", "ownerId"]
+    }
+  },
+  "firestore": {
+    "/fingerprints/{fingerprintId}": {
+      "schema": "FingerprintRecord",
+      "description": "Collection of stored fingerprint samples"
+    }
+  }
+}
